@@ -1,4 +1,5 @@
 ---
+import ProjectGallery from "@components/ProjectGallery.astro";
 import type { CollectionEntry } from "astro:content";
 // import { readingTime } from "@lib/utils";
 
@@ -12,6 +13,7 @@ const { title, summary } = data;
 
 const demoUrl = collection === "projects" ? data.demoUrl : null;
 const repoUrl = collection === "projects" ? data.repoUrl : null;
+const images = collection === "projects" ? (data.images ?? []) : [];
 ---
 
 <div>
@@ -94,4 +96,5 @@ const repoUrl = collection === "projects" ? data.repoUrl : null;
       </div>
     )
   }
+  <ProjectGallery title={title} images={images} />
 </div>

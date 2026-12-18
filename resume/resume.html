@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<!--
+  Source for public/Yan-Min-Thwin-Resume.pdf.
+  Edit this file, then run: npm run resume
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Yan Min Thwin – Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500&family=Nunito:ital,wght@0,400;0,700;0,800;1,400&display=block" rel="stylesheet" />
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Nunito", sans-serif; color: #1f1f1f; font-size: 9.6pt; line-height: 1.32; background: #888; }
+  a { color: inherit; text-decoration: none; }
+
+  /* One A4 sheet with the orange / teal frame */
+  .page {
+    width: 210mm; height: 297mm; position: relative; overflow: hidden;
+    background:
+      linear-gradient(135deg, #ff9a3c 0%, #ff7b3a 22%, transparent 22.1%),
+      linear-gradient(225deg, #ffc93c 0%, #ffb03a 10%, transparent 10.1%),
+      linear-gradient(315deg, #ff7b3a 0%, #ff6a35 14%, transparent 14.1%),
+      linear-gradient(160deg, #ff8f3a 0%, #ff8f3a 45%, #17586a 45.1%, #134f60 100%);
+    page-break-after: always; break-after: page;
+  }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  .sheet { position: absolute; inset: 8.5mm 8.5mm 8.5mm 8.5mm; background: #fff; padding: 11mm 14mm 8mm; }
+
+  /* Header */
+  header { display: flex; justify-content: space-between; align-items: flex-start; }
+  h1 { font-family: "Comfortaa", sans-serif; font-weight: 500; font-size: 30pt; line-height: 1.1; letter-spacing: .5px; }
+  .role { font-style: italic; font-size: 18pt; margin-top: 1.5mm; }
+  .photo { width: 32mm; height: 32mm; border-radius: 50%; object-fit: cover; object-position: 50% 8%; flex-shrink: 0; }
+  .contacts { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 1.8mm 6mm; margin-top: 3.5mm; font-size: 9.8pt; }
+  .contacts a, .contacts span { display: inline-flex; align-items: center; gap: 2mm; white-space: nowrap; }
+  .contacts svg { width: 3.6mm; height: 3.6mm; fill: #a8705a; flex-shrink: 0; }
+  .summary { margin-top: 5mm; font-size: 10pt; }
+
+  /* Sections */
+  h2 {
+    background: #ececec; text-align: center; font-weight: 800; font-size: 12.5pt; letter-spacing: .3px;
+    padding: .8mm 0; margin: 4.5mm 0 3mm; display: flex; justify-content: center; align-items: center; gap: 2.5mm;
+  }
+  h2 svg { width: 4.4mm; height: 4.4mm; fill: #111; }
+  .entry { display: grid; grid-template-columns: 40mm 1fr; column-gap: 2mm; margin-bottom: 3mm; }
+  .meta { line-height: 1.35; }
+  .entry h3 { font-size: 9.9pt; font-weight: 800; }
+  .ext { display: inline-block; width: 2.6mm; height: 2.6mm; margin-left: .6mm; vertical-align: .2mm; stroke: #555; fill: none; stroke-width: 2; }
+  ul { padding-left: 6.5mm; }
+  li { margin-top: .2mm; }
+  b { font-weight: 800; }
+
+  .project { margin-bottom: 2mm; }
+  .project h3 { font-size: 9.9pt; font-weight: 800; }
+  .project p { padding-left: 3mm; }
+  .stack { color: #555; }
+
+  .skills p { margin-bottom: 1.6mm; }
+  .skills .sep { color: #bbb; margin: 0 1.6mm; }
+
+  @media screen { body { padding: 10mm 0; } .page { margin: 0 auto 10mm; box-shadow: 0 4px 20px rgba(0,0,0,.3); } }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="ext" viewBox="0 0 24 24"><path d="M14 3h7v7M21 3l-9 9M19 14v6H4V5h6"/></symbol>
+</svg>
+
+<!-- PAGE 1 -->
+<section class="page"><div class="sheet">
+  <header>
+    <div>
+      <h1>Yan Min Thwin</h1>
+      <p class="role">Full-stack Engineer</p>
+      <div class="contacts">
+        <a href="mailto:yanminthwin@gmail.com"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2 2v.4l8 5 8-5V7z"/></svg>yanminthwin@gmail.com</a>
+        <a href="tel:+660616760805"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>+660616760805</a>
+        <span></span>
+        <a href="https://yanminthwin.dev/"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.9a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8zM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4zM4.3 14a8 8 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4zm.8 2h2.9c.3 1.3.8 2.5 1.4 3.6A8 8 0 0 1 5.1 16zM8 8H5.1a8 8 0 0 1 4.3-3.6C8.8 5.5 8.3 6.7 8 8zm4 12c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4zm.3 5.6c.6-1.1 1.1-2.3 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6zM16.3 14a16.5 16.5 0 0 0 0-4h3.4a8 8 0 0 1 0 4z"/></svg>yanminthwin.dev</a>
+        <a href="https://www.linkedin.com/in/yan-min-thwin/"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zm4 7v8h2.5v-8zm1.25-4a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8zM11 10v8h2.5v-4.2c0-1.2.6-1.8 1.5-1.8s1.3.6 1.3 1.8V18H19v-4.8c0-2.3-1.2-3.4-2.9-3.4-1.2 0-2 .6-2.6 1.4V10z"/></svg>Yan Min Thwin</a>
+        <a href="https://github.com/anbehindY"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>anbehindY</a>
+        <a href="https://medium.com/@yanminthwin"><svg viewBox="0 0 24 24"><ellipse cx="7" cy="12" rx="5" ry="5"/><ellipse cx="16" cy="12" rx="2.5" ry="4.6"/><ellipse cx="21" cy="12" rx="1" ry="4"/></svg>Yan Min Thwin</a>
+        <a href="https://x.com/yanminthwin"><svg viewBox="0 0 24 24"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg>@yanminthwin</a>
+        <span><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Bangkok, Thailand</span>
+      </div>
+    </div>
+    <img class="photo" src="../public/profile.png" alt="Yan Min Thwin" />
+  </header>
+
+  <p class="summary">
+    Full-Stack Engineer with nearly four years of experience building scalable web and mobile
+    products. Specialized in Next.js, NestJS, React Native, and AWS, using AI-powered workflows to
+    architect and ship production-ready systems from the database to the browser and the phone.
+  </p>
+
+  <h2><svg viewBox="0 0 24 24"><path d="M9 3h6a2 2 0 0 1 2 2v1h3a2 2 0 0 1 2 2v4H2V8a2 2 0 0 1 2-2h3V5a2 2 0 0 1 2-2zm0 3h6V5H9zM2 14h8v2h4v-2h8v5a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/></svg>PROFESSIONAL EXPERIENCE</h2>
+
+  <div class="entry">
+    <div class="meta">2026 May – Present<br />Bangkok, Thailand</div>
+    <div>
+      <h3>Full Stack Engineer, <a href="https://messagespring.com/">MessageSpring<svg class="ext"><use href="#ext"/></svg></a></h3>
+      <ul>
+        <li><b>Built and launched <a href="https://qasaliving.com/">QasaLiving</a></b>, an all-in-one property management platform, across the <b>Next.js</b> web app, its BFF layer, and <b>NestJS</b> microservices on <b>PostgreSQL</b> and <b>Drizzle ORM</b>. Live with residents and staff, and improved continuously.</li>
+        <li><b>Building Omnia Golf</b>, a full-stack golf app with a <b>React Native</b> mobile app that lets players book tee times online and helps golf courses manage their bookings.</li>
+        <li><b>Shipping APIs for resident mobile apps</b> with <b>Zod</b>-validated contracts and contract testing between services.</li>
+        <li><b>Working on a cloud-native platform</b> on <b>AWS (EKS, Aurora, Cognito)</b>, with AI-assisted workflows built into planning, review, and QA.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="meta">2025 April –<br />2026 April<br />Bangkok, Thailand</div>
+    <div>
+      <h3>Full Stack Engineer, <a href="https://i4bsolutions.com/">Geek Squad Studio<svg class="ext"><use href="#ext"/></svg></a></h3>
+      <ul>
+        <li><b>Architected and shipped</b> internal business portals and data-driven tools using <b>Next.js, NestJS,</b> and <b>Supabase</b>, focusing on modularity and long-term scalability.</li>
+        <li><b>Built cross-platform mobile apps</b> with <b>React Native</b>, sharing APIs and business logic with the web portals.</li>
+        <li><b>Designed resilient infrastructure</b> on <b>AWS</b> utilizing <b>ECS Fargate, RDS, and S3</b>, managed through <b>Terraform</b> to ensure environment consistency and 99.9% uptime.</li>
+        <li><b>Automated complex CI/CD pipelines</b> using <b>GitHub Actions</b>, reducing deployment lead time and ensuring robust security via secrets management.</li>
+        <li><b>Pioneered AI-accelerated development</b> workflows, utilizing LLMs for automated unit testing and architectural scaffolding to increase team velocity.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="meta">2025 January –<br />2025 April<br />Singapore, Remote</div>
+    <div>
+      <h3>Full-Stack Engineer, <a href="https://www.brillar.io/">Brillar<svg class="ext"><use href="#ext"/></svg></a></h3>
+      <ul>
+        <li><b>Engineered AI-integrated applications</b> using the <b>MERN stack</b>, implementing real-time model inference and complex data processing pipelines.</li>
+        <li><b>Developed scalable API architectures</b> to bridge high-performance frontends within an event-driven system.</li>
+        <li><b>Collaborated</b> with AI teams to deploy, optimize, and scale machine learning models in production environments.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="meta">2023 October –<br />2024 October<br />Yangon, Myanmar</div>
+    <div>
+      <h3>Front End Developer, <a href="https://dinger.asia/">Dinger<svg class="ext"><use href="#ext"/></svg></a></h3>
+      <ul>
+        <li>Contributed to the creation of <b>an admin portal for MTB Bank's wallet app</b>, working closely with UI/UX designers to improve administrative efficiency and user management.</li>
+      </ul>
+    </div>
+  </div>
+
+</div></section>
+
+<!-- PAGE 2 -->
+<section class="page"><div class="sheet">
+  <h2 style="margin-top:0"><svg viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.9V17h2V9zM5 13.2v4L12 21l7-3.8v-4L12 17z"/></svg>EDUCATION</h2>
+
+  <div class="entry">
+    <div class="meta">2022 July –<br />2026 April</div>
+    <div>
+      <h3><a href="https://institute.kmd.com.sg/">KMD COLLEGE<svg class="ext"><use href="#ext"/></svg></a>, B.Sc. (Hons) Computing, University of Greenwich</h3>
+      <ul>
+        <li>Studied a diverse range of subjects including programming, database management, and software development methodologies.</li>
+        <li>Earned the NCC Computing Diploma with distinction, then completed the top-up B.Sc. (Hons) in Computing awarded by the University of Greenwich.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="meta">2023 February –<br />2023 October</div>
+    <div>
+      <h3><a href="https://www.microverse.org/">Microverse<svg class="ext"><use href="#ext"/></svg></a>, Full Stack Web Development Program</h3>
+      <ul>
+        <li>Spent 1300+ hours mastering algorithms, data structures, and full-stack development while building projects with Ruby, Rails, JavaScript, React, and Redux.</li>
+        <li>Developed skills in remote pair programming using GitHub, industry-standard git-flow, and daily standups with international remote developers.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="meta">2016 December –<br />2020 March</div>
+    <div>
+      <h3><a href="https://um1yangon.edu.mm/en/">University of Medicine (1)<svg class="ext"><use href="#ext"/></svg></a>, M.B.B.S</h3>
+      <ul>
+        <li>Studied Clinical Medicine, Surgery, Orthopedics and Neurology, Public Health, and Pharmacology.</li>
+        <li>Completed clinical rotations in Internal Medicine, Surgery, and Emergency Medicine at Yangon General Hospital.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2><svg viewBox="0 0 24 24"><path d="M2 5a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v1H7.5a2 2 0 0 0-1.9 1.4L3 18zm5.5 5H23l-3 10H3.5z"/></svg>PROJECTS</h2>
+
+  <div class="project">
+    <h3><a href="https://qasaliving.com/">QasaLiving<svg class="ext"><use href="#ext"/></svg></a></h3>
+    <p>All-in-one property management platform with resident and staff apps: shuttle tracking, parcels, translated notices, bill payments, and maintenance.<br /><span class="stack">Next.js · NestJS · PostgreSQL · Drizzle · AWS</span></p>
+  </div>
+  <div class="project">
+    <h3>Omnia Golf</h3>
+    <p>Golf platform where players book tee times online and golf courses manage their bookings.<br /><span class="stack">React Native · Next.js · NestJS · PostgreSQL</span></p>
+  </div>
+  <div class="project">
+    <h3><a href="https://platform.messagespring.com/">MessageSpring<svg class="ext"><use href="#ext"/></svg></a></h3>
+    <p>AI-assisted omnichannel messaging platform: multilingual messages across SMS, email, app, and social, with a subscriber CRM.<br /><span class="stack">Next.js · NestJS · AI</span></p>
+  </div>
+  <div class="project">
+    <h3><a href="https://iconic-frontend.vercel.app/">Iconic<svg class="ext"><use href="#ext"/></svg></a></h3>
+    <p>E-commerce website for Apple products and accessories.<br /><span class="stack">Next.js · Redux · Nest.js · Tailwind CSS</span></p>
+  </div>
+  <div class="project">
+    <h3><a href="https://www.atenxion.ai/">Atenxion<svg class="ext"><use href="#ext"/></svg></a></h3>
+    <p>AI-powered productivity platform that helps users achieve deep focus and mental clarity.<br /><span class="stack">Next.js · MongoDB · Express.js</span></p>
+  </div>
+
+  <h2><svg viewBox="0 0 24 24"><path d="M12 2a8 8 0 0 0-8 8c0 2.6 1.3 4.9 3.2 6.4V21h3v-2h3.6v2h3v-4.6A8 8 0 0 0 12 2zm-1 4h2v3h3v2h-3v3h-2v-3H8V9h3z"/></svg>SKILLS</h2>
+
+  <div class="skills">
+    <p><b>Languages:</b> TypeScript<span class="sep">|</span>JavaScript<span class="sep">|</span>Ruby<span class="sep">|</span>Python</p>
+    <p><b>Front End &amp; Mobile:</b> Next.js<span class="sep">|</span>React<span class="sep">|</span>React&nbsp;Native<span class="sep">|</span>Tailwind&nbsp;CSS<span class="sep">|</span>Ant&nbsp;Design<span class="sep">|</span>Material&nbsp;UI<span class="sep">|</span>Shadcn<span class="sep">|</span>Motion</p>
+    <p><b>Backend &amp; Database:</b> NestJS<span class="sep">|</span>Express.js<span class="sep">|</span>PostgreSQL<span class="sep">|</span>Drizzle&nbsp;ORM<span class="sep">|</span>MongoDB</p>
+    <p><b>Cloud &amp; DevOps:</b> AWS<span class="sep">|</span>GCP<span class="sep">|</span>Terraform<span class="sep">|</span>Docker<span class="sep">|</span>Digital&nbsp;Ocean<span class="sep">|</span>GitHub&nbsp;Actions</p>
+    <p><b>Engineering Mindset:</b> Problem&#8209;Driven<span class="sep">|</span>Systems&nbsp;Thinking<span class="sep">|</span>Analytical&nbsp;Research<span class="sep">|</span>Collaborative<span class="sep">|</span>AI&#8209;Native<span class="sep">|</span>Growth&#8209;Oriented</p>
+  </div>
+</div></section>
+
+</body>
+</html>

@@ -1,14 +1,16 @@
 ---
 company: "Geek Squad Studio"
 role: "Full Stack Engineer"
-link: "https://geeksquad.studio"
+link: "https://i4bsolutions.com"
 dateStart: "04/01/2025"
-dateEnd: "NOW"
+dateEnd: "04/10/2026"
 ---
 
 Geek Squad Studio is a Bangkok-based software studio building internal business portals, data-driven tools, and bespoke product experiences for clients across the region. My focus is architecting scalable systems end-to-end and pioneering AI-accelerated engineering workflows.
 
 - **Architected and shipped** internal business portals and data-driven tools using **Next.js, NestJS, and Supabase**, focusing on modularity and long-term scalability.
+
+- **Built cross-platform mobile apps** with **React Native**, sharing APIs and business logic with the web portals.
 
 - **Designed resilient infrastructure** on **AWS** utilizing **ECS Fargate, RDS, and S3**, managed through **Terraform** to ensure environment consistency and 99.9% uptime.
 

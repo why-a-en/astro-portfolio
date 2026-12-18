@@ -3,9 +3,9 @@ import type { Site, Page, Links, Socials } from "@types";
 // Global
 export const SITE: Site = {
   TITLE:
-    "Yan Min Thwin | Full-Stack Engineer | Next.js, NestJS & AWS",
+    "Yan Min Thwin | Full-Stack Engineer | Next.js, NestJS, React Native & AWS",
   DESCRIPTION:
-    "Problem-driven Full-Stack Engineer specialized in Next.js, NestJS, and AWS. Explore Yan Min Thwin's portfolio of scalable web systems, AI-integrated applications, and cloud infrastructure built on ECS Fargate, RDS, and Terraform.",
+    "Full-Stack Engineer at MessageSpring, specialized in Next.js, NestJS, React Native, and AWS. Explore Yan Min Thwin's portfolio, including QasaLiving, a property management platform, plus AI-integrated applications and cloud infrastructure.",
   AUTHOR: "Yan Min Thwin",
 };
 
