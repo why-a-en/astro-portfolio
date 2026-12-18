@@ -6,7 +6,7 @@ import TwinklingStars from "@components/TwinklingStars.astro";
 import { SITE, SOCIALS } from "@consts";
 import PageLayout from "@layouts/PageLayout.astro";
 import { getCollection } from "astro:content";
-import profileImage from "public/profile.png";
+import profileImage from "../../public/profile.png";
 
 // const posts = (await getCollection("blog"))
 //   .filter((post) => !post.data.draft)
@@ -39,6 +39,11 @@ const stack = [
     href: "https://react.dev",
   },
   {
+    text: "React Native",
+    icon: "react",
+    href: "https://reactnative.dev",
+  },
+  {
     text: "Tailwind",
     icon: "tailwind",
     href: "https://tailwindcss.com",
@@ -52,11 +57,6 @@ const stack = [
     text: "Ruby",
     icon: "ruby",
     href: "https://www.ruby-lang.org",
-  },
-  {
-    text: "Ruby on Rails",
-    icon: "ror",
-    href: "https://rubyonrails.org",
   },
   {
     text: "Docker",
@@ -156,7 +156,7 @@ const stack = [
             Full-stack Engineer
           </p>
           <p class="animated text-sm md:text-base lg:text-lg opacity-75">
-            Problem-driven engineer specialized in Next.js, NestJS & AWS
+            Shipping real products with Next.js, NestJS, React Native & AWS
           </p>
           <div class="flex justify-center mb-4">
             <img
@@ -200,10 +200,11 @@ const stack = [
             <b><i>minimalist</i></b> & <b><i>eternal optimist</i></b>.
           </p>
           <p>
-            A problem-driven engineer with 3 years of experience building
-            scalable web systems. I specialize in Next.js, NestJS, and AWS, and
-            leverage AI-powered workflows to architect and ship resilient,
-            production-ready applications from the database to the browser.
+            A problem-driven engineer with nearly four years of experience
+            building scalable web and mobile products. I specialize in Next.js,
+            NestJS, React Native, and AWS, and use AI-powered workflows to
+            architect and ship resilient, production-ready applications from the
+            database to the browser and the phone.
           </p>
           <p>
             Throughout my career I have architected internal business portals,
@@ -214,12 +215,18 @@ const stack = [
             is fast, secure, and maintainable.
           </p>
           <p>
-            I currently work as a Full Stack Engineer at <a
+            I'm a Full Stack Engineer at <a
               class="text-yellow-300 no-underline"
-              href="https://geeksquad.studio/"
-              target="_blank">Geek Squad Studio</a
-            > in Bangkok, where I pioneer AI-accelerated development workflows and
-            build internal tools that scale with the business.
+              href="https://messagespring.com/"
+              target="_blank">MessageSpring</a
+            > in Bangkok. I helped build and launch <a
+              class="text-yellow-300 no-underline"
+              href="https://qasaliving.com/"
+              target="_blank">QasaLiving</a
+            >, a property management platform used by residents and building
+            teams. I'm also building Omnia Golf, a full-stack golf app with a
+            React Native mobile app that lets players book tee times online and
+            helps golf courses manage their bookings in one place.
           </p>
         </article>
       </section>

@@ -11,7 +11,8 @@
     "preview:network": "astro dev --host",
     "astro": "astro",
     "lint": "eslint .",
-    "lint:fix": "eslint . --fix"
+    "lint:fix": "eslint . --fix",
+    "resume": "\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf=public/Yan-Min-Thwin-Resume.pdf \"file://$PWD/resume/resume.html\""
   },
   "dependencies": {
     "@astrojs/check": "^0.8.2",

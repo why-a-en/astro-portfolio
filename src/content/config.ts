@@ -32,6 +32,8 @@ const projects = defineCollection({
     draft: z.boolean().optional(),
     demoUrl: z.string().optional(),
     repoUrl: z.string().optional(),
+    // Paths under /public; the first one is the card thumbnail.
+    images: z.array(z.string()).optional(),
   }),
 });
 

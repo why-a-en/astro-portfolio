@@ -1,0 +1,23 @@
+---
+type Props = {
+  title: string;
+  images: string[];
+};
+
+const { title, images } = Astro.props;
+---
+
+{
+  images.length > 0 && (
+    <div class="mt-8 flex flex-wrap justify-center gap-4">
+      {images.map((src) => (
+        <img
+          src={src}
+          alt={`${title} screenshot`}
+          loading="lazy"
+          class="max-w-full max-h-[75vh] w-auto rounded-lg border border-black/10 dark:border-white/15"
+        />
+      ))}
+    </div>
+  )
+}
