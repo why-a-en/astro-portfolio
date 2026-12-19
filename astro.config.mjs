@@ -6,7 +6,7 @@ import solidJs from "@astrojs/solid-js";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://yanminthwin.me",
+  site: "https://yanminthwin.dev",
   integrations: [
     mdx(),
     sitemap(),
