@@ -1,0 +1,67 @@
+---
+// Hand-drawn "Yan" signature for the nav. It writes itself on a visitor's
+// first page load, then shows finished on every later page.
+---
+
+<script is:inline>
+  try {
+    if (localStorage.getItem("signature-seen")) {
+      document.documentElement.classList.add("signature-seen");
+    } else {
+      localStorage.setItem("signature-seen", "1");
+    }
+  } catch (e) {}
+</script>
+
+<svg
+  class="signature text-gray-900 dark:text-gray-100"
+  viewBox="0 0 150 72"
+  width="84"
+  height="40"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="3.2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  role="img"
+  aria-label="Yan"
+>
+  <path
+    pathLength="1"
+    d="M10 14 C14 30 22 40 32 40 C42 40 48 28 52 12 C50 35 42 58 30 70 C22 77 14 70 24 63 C34 56 50 50 62 46 C56 42 48 50 52 56 C56 62 66 54 68 44 C67 52 68 58 74 56 C80 52 82 44 86 42 C84 50 82 56 82 58 C86 48 92 42 98 44 C102 46 100 56 104 58 C110 60 122 50 140 34"
+  ></path>
+  <circle
+    class="dot fill-yellow-600 stroke-yellow-600 dark:fill-yellow-300 dark:stroke-yellow-300"
+    pathLength="1"
+    cx="140"
+    cy="20"
+    r="2.6"></circle>
+</svg>
+
+<style>
+  .signature path,
+  .signature circle {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+    animation: signature-draw 1.6s cubic-bezier(0.6, 0.1, 0.3, 1) both;
+  }
+  .signature .dot {
+    animation-delay: 1.36s;
+    animation-duration: 0.56s;
+  }
+  :global(.signature-seen) .signature path,
+  :global(.signature-seen) .signature circle {
+    animation: none;
+  }
+  @keyframes signature-draw {
+    from {
+      stroke-dashoffset: 1;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .signature path,
+    .signature circle {
+      animation: none;
+    }
+  }
+</style>
